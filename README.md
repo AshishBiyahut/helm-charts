@@ -1,2 +1,2 @@
 # helm-charts
-Repository to host helm charts
+Repository to host helm charts for nginx
